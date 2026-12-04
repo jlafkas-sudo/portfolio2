@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>John Lafkas | Data Analyst Portfolio</title>
+<meta name="description" content="Portfolio of John Lafkas, FinTech student at the University of Delaware seeking a data analyst role.">
+<style>
+  :root {
+    --bg: #f4f7fa;
+    --surface: #ffffff;
+    --text: #1f2d3d;
+    --muted: #5b6b7c;
+    --primary: #2c5f7c;
+    --primary-dark: #1d4258;
+    --accent: #e3eef5;
+    --border: #dbe4ec;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+  }
+  .container { width: 100%; max-width: 920px; margin: 0 auto; padding: 0 20px; }
+
+  header {
+    background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+    color: #fff;
+    padding: 56px 0;
+  }
+  .hero { display: flex; align-items: center; gap: 36px; }
+  .hero img {
+    width: 170px; height: 170px; border-radius: 50%;
+    object-fit: cover; border: 5px solid rgba(255,255,255,.85);
+    background: #fff; flex-shrink: 0;
+  }
+  .hero h1 { font-size: 2.6rem; line-height: 1.15; margin-bottom: 10px; }
+  .hero p { font-size: 1.15rem; opacity: .92; max-width: 540px; }
+
+  nav { background: var(--surface); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 10; }
+  nav .container { display: flex; gap: 6px 18px; flex-wrap: wrap; padding-top: 12px; padding-bottom: 12px; }
+  nav a { color: var(--primary); text-decoration: none; font-weight: 600; font-size: .95rem; }
+  nav a:hover { text-decoration: underline; }
+
+  section { padding: 44px 0 8px; }
+  h2 {
+    font-size: 1.5rem; color: var(--primary-dark);
+    margin-bottom: 20px; padding-bottom: 8px;
+    border-bottom: 3px solid var(--accent);
+  }
+  .card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 12px; padding: 22px 24px; margin-bottom: 16px;
+    box-shadow: 0 1px 3px rgba(31,45,61,.05);
+  }
+  .card h3 { font-size: 1.1rem; color: var(--text); }
+  .card .org { color: var(--primary); font-weight: 600; }
+  .card .date { color: var(--muted); font-size: .9rem; margin-bottom: 8px; }
+  .card ul { padding-left: 20px; margin-top: 8px; }
+  .card li { margin-bottom: 6px; }
+
+  .skill-group { margin-bottom: 18px; }
+  .skill-group h3 { font-size: 1rem; color: var(--muted); margin-bottom: 8px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+  .tag {
+    background: var(--accent); color: var(--primary-dark);
+    padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 500;
+  }
+
+  .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+  .project {
+    display: block; text-decoration: none; color: inherit;
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 12px; padding: 24px;
+    transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease;
+  }
+  .project:hover, .project:focus {
+    transform: translateY(-3px); border-color: var(--primary);
+    box-shadow: 0 6px 16px rgba(44,95,124,.15);
+  }
+  .project h3 { color: var(--primary-dark); margin-bottom: 8px; }
+  .project span { color: var(--primary); font-weight: 600; font-size: .95rem; }
+
+  .contact-link {
+    display: inline-block; background: var(--primary); color: #fff;
+    text-decoration: none; padding: 12px 26px; border-radius: 8px; font-weight: 600;
+  }
+  .contact-link:hover { background: var(--primary-dark); }
+
+  footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 40px 0 32px; }
+
+  @media (max-width: 640px) {
+    header { padding: 36px 0; }
+    .hero { flex-direction: column; text-align: center; gap: 20px; }
+    .hero img { width: 140px; height: 140px; }
+    .hero h1 { font-size: 2rem; }
+    .card { padding: 18px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container hero">
+    <img src="https://github.com/user-attachments/assets/2d42ace1-3ade-4f27-a3bc-3ee17ca19a8d" alt="Photo of John Lafkas">
+    <div>
+      <h1>John Lafkas</h1>
+      <p>FinTech student at the University of Delaware, building skills in data analysis and seeking a data analyst role.</p>
+    </div>
+  </div>
+</header>
+
+<nav>
+  <div class="container">
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<main class="container">
+
+  <section id="about">
+    <h2>About me</h2>
+    <p>I am a Financial Technology student at the University of Delaware's Lerner College of Business and Economics, graduating in May 2027. I have analyzed market data, IT spending and consumer credit risk through internships and team projects. I use Python, SQL, R, Excel and Tableau and am looking for a data analyst position.</p>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+
+    <div class="card">
+      <h3>IT Service Management Intern</h3>
+      <div class="org">Nassau Financial Group</div>
+      <div class="date">June 2026 – August 2026</div>
+      <ul>
+        <li>Evaluated software licensing and AWS spending to identify cost-saving opportunities.</li>
+        <li>Worked with stakeholders to optimize licensing, cloud resources and asset management.</li>
+        <li>Presented IT recommendations identifying approximately $103K in potential savings.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Real Estate Intern</h3>
+      <div class="org">Douglas Elliman</div>
+      <div class="date">June 2025 – August 2025</div>
+      <ul>
+        <li>Analyzed real estate market data and comparable sales to support pricing and investment decisions.</li>
+        <li>Assisted with transaction documentation and coordinated with clients, attorneys and lenders.</li>
+        <li>Used Excel to track transactions and improve workflow efficiency.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="card">
+      <h3>Bachelor of Science in FinTech (Financial Technology)</h3>
+      <div class="org">University of Delaware, Newark, DE</div>
+      <div class="date">Alfred Lerner School of Business and Economics · May 2027</div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+
+    <div class="skill-group">
+      <h3>Technical &amp; Analytical</h3>
+      <div class="tags">
+        <span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Excel</span>
+        <span class="tag">Tableau</span><span class="tag">R</span><span class="tag">ESM</span>
+        <span class="tag">ITSM</span><span class="tag">Google Workspace</span><span class="tag">Microsoft Office Suite</span>
+      </div>
+    </div>
+
+    <div class="skill-group">
+      <h3>Financial &amp; Business</h3>
+      <div class="tags">
+        <span class="tag">Fidelity Investments Platform</span><span class="tag">PeopleSoft</span>
+        <span class="tag">Financial Modeling</span><span class="tag">Market Research</span>
+      </div>
+    </div>
+
+    <div class="skill-group">
+      <h3>Languages</h3>
+      <div class="tags">
+        <span class="tag">English (Fluent)</span><span class="tag">Greek (Proficient)</span><span class="tag">Spanish (Conversational)</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>My projects</h2>
+    <div class="projects">
+      <a class="project" href="projects/project-1.html">
+        <h3>My first project</h3>
+        <span>View project →</span>
+      </a>
+      <a class="project" href="projects/project-2.html">
+        <h3>My second project</h3>
+        <span>View project →</span>
+      </a>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <a class="contact-link" href="https://www.linkedin.com/in/john-lafkas-4862b32b0" target="_blank" rel="noopener">Connect on LinkedIn</a>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">&copy; John Lafkas</div>
+</footer>
+
+</body>
+</html>
